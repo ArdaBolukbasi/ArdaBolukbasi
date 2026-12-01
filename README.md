@@ -56,6 +56,28 @@
     </td>
     <td width="50%" align="center" valign="top">
       <h3 align="center">
+        <img src="https://ardabolukbasi.com/portfolio/crow-mark.webp" width="50" alt="" />
+        <br />
+        Crow · Broken-Link Auditing
+      </h3>
+      <a href="https://ardabolukbasi.com/tasarimlar/editorial">
+        <img src="https://ardabolukbasi.com/portfolio/crow-board.webp" width="95%" alt="Crow dashboard showing broken-link findings with visual evidence" />
+      </a>
+      <p>Crow finds broken links, captures screenshots as evidence, and gives teams a shared board to track fixes.</p>
+      <p><b>Python · FastAPI · PostgreSQL · Playwright</b></p>
+      <a href="https://ardabolukbasi.com/tasarimlar/editorial">Read the case study</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+<h2 align="center">📂 Other Applications & Solutions</h2>
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3 align="center">
           <img src="https://github.com/ArdaBolukbasi/purepix-web/raw/main/favicon.png" width="50" style="vertical-align: middle; margin-right: 8px;">
             <br>
           PurePix - AI Image Optimizer
@@ -79,26 +101,6 @@
       <a href="https://github.com/ArdaBolukbasi/purepix">
         <img src="https://img.shields.io/badge/💻_Source_Code-View_Repo-blueviolet?style=for-the-badge" />
       </a>
-    </td>
-  </tr>
-</table>
-
----
-
-<h2 align="center">📂 Other Applications & Solutions</h2>
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h3 align="center">🚗 Car Rental Automation</h3>
-      <a href="https://github.com/ArdaBolukbasi/Car-Rental-Automation">
-        <img src="./Car_Renting_Panel.jpg" width="95%" height="200" style="object-fit: cover; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);" alt="Car Rental">
-      </a>
-      <br/>
-      <b>👆 Python Desktop App</b>
-      <p>
-        Advanced desktop automation built with CustomTkinter. Features user management, vehicle tracking, and rental logic.
-      </p>
     </td>
     <td width="50%" align="center" valign="top">
       <h3 align="center">🌐 Personal Portfolio</h3>
