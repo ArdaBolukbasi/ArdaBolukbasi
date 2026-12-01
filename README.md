@@ -60,12 +60,14 @@
         <br />
         Crow · Broken-Link Auditing
       </h3>
-      <a href="https://ardabolukbasi.com/tasarimlar/editorial">
-        <img src="https://ardabolukbasi.com/portfolio/crow-board.webp" width="95%" alt="Crow dashboard showing broken-link findings with visual evidence" />
-      </a>
+      <img src="https://ardabolukbasi.com/portfolio/crow-board.webp" width="95%" alt="Crow dashboard showing broken-link findings with visual evidence" />
       <p>Crow finds broken links, captures screenshots as evidence, and gives teams a shared board to track fixes.</p>
-      <p><b>Python · FastAPI · PostgreSQL · Playwright</b></p>
-      <a href="https://ardabolukbasi.com/tasarimlar/editorial">Read the case study</a>
+      <div align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/Playwright-2E7D32?style=for-the-badge" alt="Playwright" />
+      </div>
     </td>
   </tr>
 </table>
@@ -109,8 +111,20 @@
         <img src="https://raw.githubusercontent.com/ArdaBolukbasi/ArdaBolukbasi-web/main/docs/screenshots/workbench-mobile.jpg" width="19%" alt="Workbench portfolio on mobile" />
       </a>
       <p>My Turkish and English software portfolio. Workbench opens projects, certificates, videos, and my résumé in desktop windows, with a phone-style home screen on mobile.</p>
-      <a href="https://ardabolukbasi.com/">Live site</a> ·
-      <a href="https://github.com/ArdaBolukbasi/ArdaBolukbasi-web#screenshots">Source code and screenshots</a>
+      <div align="center">
+        <img src="https://img.shields.io/badge/Next.js-React-000000?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js and React" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-0891B2?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/Firebase-DD7C0A?style=for-the-badge&amp;logo=firebase&amp;logoColor=white" alt="Firebase" />
+        <img src="https://img.shields.io/badge/Framer_Motion-5850A2?style=for-the-badge" alt="Framer Motion" />
+      </div>
+      <br />
+      <a href="https://ardabolukbasi.com/">
+        <img src="https://img.shields.io/badge/Live_Demo-Click_Here-brightgreen?style=for-the-badge" alt="Open the live portfolio" />
+      </a>
+      <a href="https://github.com/ArdaBolukbasi/ArdaBolukbasi-web">
+        <img src="https://img.shields.io/badge/Source_Code-View_Repo-blueviolet?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View the portfolio source repository" />
+      </a>
     </td>
   </tr>
   
