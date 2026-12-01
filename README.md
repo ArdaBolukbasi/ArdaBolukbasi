@@ -102,17 +102,13 @@
     </td>
     <td width="50%" align="center" valign="top">
       <h3 align="center">🌐 Personal Portfolio</h3>
-      <a href="https://github.com/ArdaBolukbasi/ArdaBolukbasi-web" target="_blank">
-        <img src="wep.png" width="95%" height="200" style="object-fit: cover; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);" alt="Portfolio">
+      <a href="https://ardabolukbasi.com/">
+        <img src="https://raw.githubusercontent.com/ArdaBolukbasi/ArdaBolukbasi-web/main/docs/screenshots/workbench-desktop.jpg" width="70%" alt="Workbench portfolio on desktop" />
+        <img src="https://raw.githubusercontent.com/ArdaBolukbasi/ArdaBolukbasi-web/main/docs/screenshots/workbench-mobile.jpg" width="19%" alt="Workbench portfolio on mobile" />
       </a>
-      <br/>
-      <b>👆 Web Development</b>
-      <p>
-        Multi-language (TR/EN) portfolio site with dynamic dark mode and GitHub API integration.
-      </p>
-      <a href="https://ardabolukbasi.com/" target="_blank">
-    <img src="https://img.shields.io/badge/🚀_Live_Demo-Click_Here-success?style=for-the-badge" />
-  </a>
+      <p>My Turkish and English software portfolio. Workbench opens projects, certificates, videos, and my résumé in desktop windows, with a phone-style home screen on mobile.</p>
+      <a href="https://ardabolukbasi.com/">Live site</a> ·
+      <a href="https://github.com/ArdaBolukbasi/ArdaBolukbasi-web#screenshots">Source code and screenshots</a>
     </td>
   </tr>
   
