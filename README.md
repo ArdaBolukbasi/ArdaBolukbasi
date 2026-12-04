@@ -58,9 +58,9 @@
       <h3 align="center">
         <img src="https://ardabolukbasi.com/portfolio/crow-mark.webp" width="50" alt="" />
         <br />
-        Crow · Broken-Link Auditing
+                <a href="https://github.com/ArdaBolukbasi/Crow-Showcase">Crow · Broken-Link Auditing</a>
       </h3>
-      <img src="https://ardabolukbasi.com/portfolio/crow-board.webp" width="95%" alt="Crow dashboard showing broken-link findings with visual evidence" />
+            <a href="https://github.com/ArdaBolukbasi/Crow-Showcase"><img src="https://ardabolukbasi.com/portfolio/crow-board.webp" width="95%" alt="Crow dashboard showing broken-link findings with visual evidence" /></a>
       <p>Crow finds broken links, captures screenshots as evidence, and gives teams a shared board to track fixes.</p>
       <div align="center">
         <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
