@@ -60,7 +60,8 @@
         <br />
                 <a href="https://github.com/ArdaBolukbasi/Crow-Showcase">Crow · Broken-Link Auditing</a>
       </h3>
-            <a href="https://github.com/ArdaBolukbasi/Crow-Showcase"><img src="https://ardabolukbasi.com/portfolio/crow-board.webp" width="95%" alt="Crow dashboard showing broken-link findings with visual evidence" /></a>
+            <a href="https://github.com/ArdaBolukbasi/Crow-Showcase"><img src="crow.png" width="200%" alt="Crow dashboard showing broken-link findings with visual evidence" /></a>
+      <br></br>
       <p>Crow finds broken links, captures screenshots as evidence, and gives teams a shared board to track fixes.</p>
       <div align="center">
         <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
