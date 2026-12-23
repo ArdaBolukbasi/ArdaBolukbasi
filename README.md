@@ -106,25 +106,29 @@
       </a>
     </td>
     <td width="50%" align="center" valign="top">
-      <h3 align="center">🌐 Personal Portfolio</h3>
-      <a href="https://ardabolukbasi.com/">
-        <img src="https://raw.githubusercontent.com/ArdaBolukbasi/ArdaBolukbasi-web/main/docs/screenshots/workbench-desktop.jpg" width="70%" alt="Workbench portfolio on desktop" />
-        <img src="https://raw.githubusercontent.com/ArdaBolukbasi/ArdaBolukbasi-web/main/docs/screenshots/workbench-mobile.jpg" width="19%" alt="Workbench portfolio on mobile" />
+      <h3 align="center">
+          <img src="https://github.com/ArdaBolukbasi/vector-web/raw/main/icon.png" width="50" alt="" />
+            <br>
+          Vector - Pattern to Cut-Ready Vector
+        </h3>
+      <a href="https://vector.ardabolukbasi.com">
+        <img src="https://github.com/ArdaBolukbasi/vector-web/raw/main/images/home.webp" width="95%" alt="Vector home screen turning a blurry pattern into clean outlines" />
       </a>
-      <p>My Turkish and English software portfolio. Workbench opens projects, certificates, videos, and my résumé in desktop windows, with a phone-style home screen on mobile.</p>
+      <br/><br/>
+      <p>
+        Turns blurry pattern photos into <b>cut-ready EPS and SVG</b> files. The Python engine runs <b>inside the browser</b>, so pictures never leave the device.
+      </p>
       <div align="center">
-        <img src="https://img.shields.io/badge/Next.js-React-000000?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js and React" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-0891B2?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
-        <img src="https://img.shields.io/badge/Firebase-DD7C0A?style=for-the-badge&amp;logo=firebase&amp;logoColor=white" alt="Firebase" />
-        <img src="https://img.shields.io/badge/Framer_Motion-5850A2?style=for-the-badge" alt="Framer Motion" />
+        <img src="https://img.shields.io/badge/Python-OpenCV-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python and OpenCV" />
+        <img src="https://img.shields.io/badge/WebAssembly-Pyodide-654FF0?style=for-the-badge&logo=webassembly&logoColor=white" alt="WebAssembly and Pyodide" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
       </div>
-      <br />
-      <a href="https://ardabolukbasi.com/">
-        <img src="https://img.shields.io/badge/Live_Demo-Click_Here-brightgreen?style=for-the-badge" alt="Open the live portfolio" />
+      <br/>
+      <a href="https://vector.ardabolukbasi.com">
+        <img src="https://img.shields.io/badge/🚀_Live_Demo-Click_Here-success?style=for-the-badge" alt="Open Vector" />
       </a>
-      <a href="https://github.com/ArdaBolukbasi/ArdaBolukbasi-web">
-        <img src="https://img.shields.io/badge/Source_Code-View_Repo-blueviolet?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View the portfolio source repository" />
+      <a href="https://github.com/ArdaBolukbasi/vector-web">
+        <img src="https://img.shields.io/badge/💻_Source_Code-View_Repo-blueviolet?style=for-the-badge" alt="View the Vector repository" />
       </a>
     </td>
   </tr>
@@ -145,18 +149,26 @@
   </a>
     </td>
     <td width="50%" align="center" valign="top">
-      <h3 align="center">📖 Interactive Portfolio</h3>
-      <a href="https://github.com/ArdaBolukbasi/Edarch-Portfolio-Interactive" target="_blank">
-        <img src="https://github.com/ArdaBolukbasi/Edarch-Portfolio-Interactive/raw/main/portf/1.jpg?raw=true" width="95%" height="200" style="object-fit: cover; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);" alt="Interactive Portfolio">
+      <h3 align="center">🌐 Personal Portfolio</h3>
+      <a href="https://ardabolukbasi.com/">
+        <img src="https://raw.githubusercontent.com/ArdaBolukbasi/ArdaBolukbasi-web/main/docs/screenshots/workbench-desktop.jpg" width="70%" alt="Workbench portfolio on desktop" />
+        <img src="https://raw.githubusercontent.com/ArdaBolukbasi/ArdaBolukbasi-web/main/docs/screenshots/workbench-mobile.jpg" width="19%" alt="Workbench portfolio on mobile" />
       </a>
-      <br/>
-      <b>👆 Creative Front-end</b>
-      <p>
-        Realistic digital flipbook built with Turn.js, demonstrating advanced JS animations.
-      </p>
-      <a href="https://portfolio.edarch.studio/flipbook_en" target="_blank">
-    <img src="https://img.shields.io/badge/🚀_Live_Demo-Click_Here-success?style=for-the-badge" />
-  </a>
+      <p>My Turkish and English software portfolio. Workbench opens projects, certificates, videos, and my résumé in desktop windows, with a phone-style home screen on mobile.</p>
+      <div align="center">
+        <img src="https://img.shields.io/badge/Next.js-React-000000?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js and React" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-0891B2?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/Firebase-DD7C0A?style=for-the-badge&amp;logo=firebase&amp;logoColor=white" alt="Firebase" />
+        <img src="https://img.shields.io/badge/Framer_Motion-5850A2?style=for-the-badge" alt="Framer Motion" />
+      </div>
+      <br />
+      <a href="https://ardabolukbasi.com/">
+        <img src="https://img.shields.io/badge/Live_Demo-Click_Here-brightgreen?style=for-the-badge" alt="Open the live portfolio" />
+      </a>
+      <a href="https://github.com/ArdaBolukbasi/ArdaBolukbasi-web">
+        <img src="https://img.shields.io/badge/Source_Code-View_Repo-blueviolet?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View the portfolio source repository" />
+      </a>
     </td>
   </tr>
 </table>
